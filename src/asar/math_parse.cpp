@@ -4,6 +4,7 @@
 #include "table.h"
 #include "unicode.h"
 #include <cmath>
+#include <cstdlib>
 
 #include "math_ast.h"
 

@@ -4,6 +4,7 @@
 #include "platform/file-helpers.h"
 #include "macro.h"
 #include <cinttypes>
+#include <cstdlib>
 
 namespace {
 struct cachedfile {
